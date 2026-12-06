@@ -1,16 +1,16 @@
 # ArenaMind AI
 
 <p>
-  <img src="https://img.shields.io/badge/OBSIDIAN_SIGNAL-111315?style=for-the-badge&labelColor=111315" alt="Obsidian Signal"/>
-  <img src="https://img.shields.io/badge/ACCENT-D7FF64?style=for-the-badge&labelColor=111315" alt="Accent"/>
+  <img src="https://img.shields.io/badge/OBSIDIAN_SIGNAL-101010?style=for-the-badge&labelColor=101010" alt="Obsidian Signal"/>
+  <img src="https://img.shields.io/badge/ACCENT-E5E5E5?style=for-the-badge&labelColor=101010" alt="Accent"/>
 </p>
 
 [![Status](https://img.shields.io/badge/Status-Release_Candidate-success)](#)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-737373.svg)](LICENSE)
 [![React](https://img.shields.io/badge/Frontend-React_18-blue.svg)](#)
 [![FastAPI](https://img.shields.io/badge/Backend-FastAPI-teal.svg)](#)
 [![Gemini](https://img.shields.io/badge/AI-Gemini_2.5_Flash-orange.svg)](#)
-[![Obsidian Signal](https://img.shields.io/badge/Theme-Obsidian%20Signal-D7FF64?style=flat&labelColor=111315)](#)
+[![Obsidian Signal](https://img.shields.io/badge/Theme-Obsidian%20Signal-E5E5E5?style=flat&labelColor=101010)](#)
 
 **The Autonomous Decision Intelligence Platform for FIFA World Cup 2026 Operations.**
 
