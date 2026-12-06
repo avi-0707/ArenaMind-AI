@@ -1,11 +1,16 @@
-# ArenaMind AI 🏟️
+# ArenaMind AI
+
+<p>
+  <img src="https://img.shields.io/badge/OBSIDIAN_SIGNAL-111315?style=for-the-badge&labelColor=111315" alt="Obsidian Signal"/>
+  <img src="https://img.shields.io/badge/ACCENT-D7FF64?style=for-the-badge&labelColor=111315" alt="Accent"/>
+</p>
 
 [![Status](https://img.shields.io/badge/Status-Release_Candidate-success)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![React](https://img.shields.io/badge/Frontend-React_18-blue.svg)](#)
 [![FastAPI](https://img.shields.io/badge/Backend-FastAPI-teal.svg)](#)
 [![Gemini](https://img.shields.io/badge/AI-Gemini_2.5_Flash-orange.svg)](#)
-[![Repository Size](https://img.shields.io/badge/Repo_Size-%3C_10_MB-brightgreen.svg)](#)
+[![Obsidian Signal](https://img.shields.io/badge/Theme-Obsidian%20Signal-D7FF64?style=flat&labelColor=111315)](#)
 
 **The Autonomous Decision Intelligence Platform for FIFA World Cup 2026 Operations.**
 
